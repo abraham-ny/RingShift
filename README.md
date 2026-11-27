@@ -3,13 +3,11 @@
 A Godot 4 desktop recreation of the classic handheld **water ring-toss toy**, made for
 **GitHub Game Off 2026 (theme: SHIFT)**.
 
+https://bravia.itch.io/ring-toss
+https://ko-fi.com/abrahamny
+
 Pump the water with **LEFT SHIFT** and **RIGHT SHIFT**, tumble real 3D plastic rings through
 the chamber and thread them onto the poles. Drag the game window to slosh the water.
-
-> **Status honesty:** this project was written in a sandbox that had **no Godot binary and no
-> way to download one**. Every script passes a GDScript 4 syntax parse (`gdparse`), but the game
-> has **not been run in Godot yet**. See *Testing* below: run the included self-test first and
-> expect to fix a few small runtime issues on first launch.
 
 ## Requirements
 
